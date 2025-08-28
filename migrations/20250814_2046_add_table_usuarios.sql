@@ -1,0 +1,5 @@
+CREATE TABLE tb_usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(20) NOT NULL,
+    email VARCHAR(40) NOT NULL UNIQUE
+);
